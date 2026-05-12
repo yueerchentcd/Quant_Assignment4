@@ -1,0 +1,18 @@
+Samples: 1000000
+Seed: 42
+S0: 100.00000000, K: 103.00000000, days: 255, sigma: 0.10000000, r: 0.01000000
+
+Asian Call Option
+NPV   = 1.29761101
+SE    = 0.00266143
+Delta = 0.34342773
+Vega  = 21.27527922  per 1.0 volatility
+Vega  = 0.21275279  per 1 volatility point
+
+European Call Option
+NPV   = 3.11629340
+Delta = 0.44212331
+
+Comparison
+Asian NPV is lower because averaging reduces volatility.
+Asian Delta is lower because averaging reduces spot sensitivity.
